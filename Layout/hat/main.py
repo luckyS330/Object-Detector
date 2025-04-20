@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import pandas as pd
 from PIL import Image, ImageOps
 import os
